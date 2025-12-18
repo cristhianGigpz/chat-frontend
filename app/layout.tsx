@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "AI Chat Assistant",
+  title: "AI Chat Assistant Legal",
   description: "Modern chat interface powered by AI",
 }
 

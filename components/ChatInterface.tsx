@@ -125,7 +125,7 @@ export default function ChatInterface() {
     >
       {/* Header */}
       <div className="bg-gradient-to-r from-primary-600 to-primary-700 text-white px-6 py-4 flex-shrink-0">
-        <h1 className="text-2xl font-bold">AI Assistant</h1>
+        <h1 className="text-2xl font-bold">AI Assistant Legal</h1>
         <p className="text-primary-100 text-sm mt-1">
           Powered by OpenAI | Real-time streaming
         </p>
